@@ -1,1 +1,0 @@
-Agustin Reyna: Bueno realizando una retrospectiva a este sprint, creo que durante este nuestro punto débil fue la comunicación, pero aun así pudimos cumplir con las consignas que se nos solicitaron. En fin creo que fue un buen trabajo grupal.
